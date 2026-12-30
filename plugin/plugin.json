@@ -1,0 +1,11 @@
+{
+  "name": "mission-control",
+  "displayName": "Mission Control",
+  "version": "0.1.0",
+  "description": "Local-first project memory, session-start reflex, and structured planning and brief workflows for Antigravity workspaces.",
+  "suggestedPrompts": [
+    "Bootstrap Mission Control for this repository",
+    "Sync PULSE.md with recent git commits",
+    "Pick up the next ready brief in .mission-control/briefs/"
+  ]
+}

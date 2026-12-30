@@ -29,3 +29,18 @@ export {
 } from './parsers/assets.js';
 export { parsePlan, serializePlan } from './parsers/plan.js';
 export { parseBrief, serializeBrief } from './parsers/brief.js';
+export {
+  equipRepo,
+  type EquipRepoOptions,
+  type EquipRepoResult,
+} from './tools/equip.js';
+export {
+  validateMissionControlRepo,
+  type FileValidationReport,
+  type RepoValidationResult,
+} from './tools/validate.js';
+export {
+  auditRepoAssets,
+  type AssetAuditEntry,
+  type AssetAuditResult,
+} from './tools/audit-assets.js';
